@@ -8,7 +8,8 @@ Stephan- backend
 Wilson - backend
 ## Who is the end user? What Personas were you designing for?
 Anyone who wants to plant a garden.
-## What was the summary of the project —ex. Use a structured approach to frame the summary. You could leverage a method like S.T.A.R. (Situation, Task, Action, Results) or P.A.R. (Problem, Action, Results).
+## What was the summary of the project?  
+ex. Use a structured approach to frame the summary. You could leverage a method like S.T.A.R. (Situation, Task, Action, Results) or P.A.R. (Problem, Action, Results).
 ### Problem: 
 Decide upon app technology and app concept.
 ### Action: 
