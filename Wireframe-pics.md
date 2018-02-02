@@ -1,1 +1,0 @@
-![](https://github.com/jimtryon/u-grow/blob/master/wireframe-page-1.jpg)
