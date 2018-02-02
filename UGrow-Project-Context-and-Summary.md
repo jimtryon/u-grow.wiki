@@ -1,14 +1,14 @@
-UGrow App Context and Summary
-Who is the client, target organization or industry?
+# UGrow App Context and Summary
+## Who is the client, target organization or industry?
 Launchcode Lift Off Group Project. Users are gardeners/homeowners (See User Stories).
 Was this a team effort, or a solo project? What other roles were involved?
 Jonathan- design and front end 
 Jim- front end and back end
 Stephan- backend
 Wilson - backend
-Who is the end user? What Personas were you designing for?
+## Who is the end user? What Personas were you designing for?
 Anyone who wants to plant a garden.
-What was the summary of the project —ex. Use a structured approach to frame the summary. You could leverage a method like S.T.A.R. (Situation, Task, Action, Results) or P.A.R. (Problem, Action, Results).
+## What was the summary of the project —ex. Use a structured approach to frame the summary. You could leverage a method like S.T.A.R. (Situation, Task, Action, Results) or P.A.R. (Problem, Action, Results).
 Problem: Decide upon app technology and app concept.
 Action: Met at Industrious for Liftoff and decided upon app technology and overall concept.
 Results: We decided on creating a planting and gardening web app.  We volunteered for roles such as design, backend, and frontend developer.
@@ -24,7 +24,7 @@ Results:
 Problem:
 Action:
 Results:
-Here is an example:
+## Here is an example:
 Client: Planting and Gardening Monthly Magazine 
 The Team: UX Director, UX Designer, Researcher, Product Manager and Developer
 Role: UX Designer
